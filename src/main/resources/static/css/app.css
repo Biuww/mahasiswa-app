@@ -1,0 +1,15 @@
+:root { --app-bg: #f4f7fb; }
+body { background: var(--app-bg); color: #202938; }
+.navbar-brand { font-weight: 700; letter-spacing: .2px; }
+.card { border: 1px solid #e7ebf1; border-radius: 14px; }
+.stat-card { min-height: 130px; }
+.form-card { max-width: 680px; }
+.detail-card { max-width: 760px; }
+.error-card { max-width: 650px; }
+.table { background: #fff; }
+.table thead th { white-space: nowrap; }
+.btn, .form-control { border-radius: 8px; }
+@media (max-width: 576px) {
+  main.container { padding-left: 14px; padding-right: 14px; }
+  .pagination { flex-wrap: wrap; }
+}
